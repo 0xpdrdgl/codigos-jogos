@@ -25,7 +25,7 @@
     "@astrojs/sitemap": "^3.7.6",
     "@fontsource/chakra-petch": "^5.3.0",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13"
+    "astro": "^7.4.14"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
