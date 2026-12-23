@@ -2867,7 +2867,17 @@
     "cookie-run-kingdom:https://cookierunkingdom.fandom.com/wiki/Redeem_Codes:https://cookierunkingdom.fandom.com/wiki/Redeem_Codes#73dfa75d4e1e",
     "cookie-run-kingdom:https://news.google.com/rss/search?q=Cookie%20Run:%20Kingdom%20codes&hl=pt-BR&gl=BR&ceid=BR%3Apt-419:CBMiZEFVX3lxTE9yWHB0MUI3SkdXMmNucVN0UDlqdkR1M0Q4VGJmUGtyWTc2VGtKYUY0QWNDZWFUWUlza2hlZ0tLX0NQaWZpTjVNUWF3bDk3VmlGMkNmX0NSSFJuWXdVX01iS0RPdGU",
     "solo-leveling-arise:https://solo-leveling-arise.fandom.com/wiki/Codes:https://solo-leveling-arise.fandom.com/wiki/Codes#adc31dd7ce65",
-    "rocket-league:https://rocketleague.fandom.com/wiki/Redeem_code:https://rocketleague.fandom.com/wiki/Redeem_code#72bd88ae1d8f"
+    "rocket-league:https://rocketleague.fandom.com/wiki/Redeem_code:https://rocketleague.fandom.com/wiki/Redeem_code#72bd88ae1d8f",
+    "honkai-star-rail:https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=6&page_size=15&type=3:47915375",
+    "honkai-star-rail:https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=6&page_size=15&type=3:47914862",
+    "roblox:https://roblox.fandom.com/wiki/Promotional_code:https://roblox.fandom.com/wiki/Promotional_code#262c8a30d74d",
+    "roblox:https://news.google.com/rss/search?q=Roblox%20codes&hl=pt-BR&gl=BR&ceid=BR%3Apt-419:CBMifEFVX3lxTE11Sl91N3VzTVpnTGdIV2hVZi1Odklobk5xV1lTNEI5Z09tQUxfMTJzanNLemVQSDRQaU5sTm45T0dHdk1adjNXZjhhMUNJYXIzVU5HNTFURktsSVFqbEp5c05tNW14cmxRaVdHUzVqZzBNQWpyUzVSZXBfNDU",
+    "fisch:https://fischipedia.org/wiki/Codes:https://fischipedia.org/wiki/Codes#03d45e0826f0",
+    "fisch:https://fischipedia.org/wiki/Codes:https://fischipedia.org/wiki/Codes#exp#b0d39d689855",
+    "fisch:https://news.google.com/rss/search?q=Fisch%20codes&hl=pt-BR&gl=BR&ceid=BR%3Apt-419:CBMilwFBVV95cUxQNzBEb3ZpQXBEajZVOUhHcjczZUJLTTRoalNpV3hOaVY5UnhQT1gzQVdqdzFRdmVFeFFVOFB6UEUycV9GQXA3SXBnakVHNzNjallMSXNuUXV5bjlHSnBUenFycDZPXzYyRDExVmhoRHlsRWdSSlZxYU45dVE0dE1WS3Vtc3FBYVNpWUM4VU1ONk1vRXVoczNF",
+    "wuthering-waves:https://news.google.com/rss/search?q=Wuthering%20Waves%20codes&hl=pt-BR&gl=BR&ceid=BR%3Apt-419:CBMicEFVX3lxTFBmdnZMejdhZFBoNWUyZTdUWmRLODhSMmRUeXVWTzQxNG1uVDNpcGREbU1TSjNyTnp2Y2ZhRUVCWExKZ0RsUlZfbWNTRXU1Snd6Yy1pTFlfRUhBRkVrRnU2aHlNR2xlU19xSThNWk9JNU8",
+    "mobile-legends-bang-bang:https://news.google.com/rss/search?q=Mobile%20Legends:%20Bang%20Bang%20codes&hl=pt-BR&gl=BR&ceid=BR%3Apt-419:CBMi9wFBVV95cUxNaTVwcTBlOU44SW5Nd1R0SVU5bkRhQkZ5U0dmTWZLbUFrTHZUakdjMmZqZEJjZVREak9oeGVxN1cwTU9CTlpwWEo2NFM4bm5xdlNmNXdvWTE3Tm91b3d6VjNlTHlrU3Bpd0htWDd6aVFpSllHT1kzNjc2Z1NUV1Z2T1I4OGE4YnZ6YjRXbl82bTk4dDJaZ29Md0NMTk9jVE04WjFqcnZMVjRfLWRENG1iYVc5QUVncVMwSTE0X2VYMldpLWY2RTRSbVFieEVpRUI1QUotT042Njcyc2kxSzJPc0JkRXdkSXdXZnhsLTZYUklBUjh6cVNF",
+    "solo-leveling-arise:https://solo-leveling-arise.fandom.com/wiki/Codes:https://solo-leveling-arise.fandom.com/wiki/Codes#004543c9d794"
   ],
   "candidatos": [
     {
@@ -5101,6 +5111,17 @@
       "fonteUrl": "https://news.google.com/rss/search?q=Blade%20Ball%20codes&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
       "contexto": "le News Title: \"Blade Ball codes\" - Google Notícias URL Source: https://news.google.com/rss/search?q=Blade%20Ball%20codes&hl=pt-BR&gl=BR&ceid=BR:pt-419 Markdown Content: ### [Blade Ball codes Dezembro 2026 - Eurogamer.pt",
       "criadoEm": "2026-12-22T19:07:17.301Z",
+      "status": "aprovado"
+    },
+    {
+      "id": "fisch:MerryFischmas3",
+      "jogoId": "fisch",
+      "codigo": "MerryFischmas3",
+      "confianca": "media",
+      "fonteRotulo": "Wiki oficial Fisch",
+      "fonteUrl": "https://fischipedia.org/wiki/Codes",
+      "contexto": "ts 1 Codes 2 Change History 3 Navigation Codes Active Codes Code Level Req. Date Added Expires Rewards MerryFischmas3 Code N/A December 12, 2026 January 9, 2027, 17:00 UTC 250 Peppermints , and 30 minutes of Insight IV .",
+      "criadoEm": "2026-12-23T12:36:04.948Z",
       "status": "aprovado"
     }
   ]
