@@ -3011,7 +3011,16 @@
     "rocket-league:https://news.google.com/rss/search?q=Rocket%20League%20codes&hl=pt-BR&gl=BR&ceid=BR%3Apt-419:CBMiigFBVV95cUxPWnFLNmFuVjVZT3pJaHFpZXp6Vk9JQ1gtVVlxd3RsYktjY0JQQTBSWVprb1NjQlIyTlZ4R1FMZXlseGxnVE5kTGdPdHRLRnNjSmRndzd0TW9ySnk3ZmpmODF1WUU4azRSQjE4aUp1ZDRFTVRVV2hRLXVBQmJrQ0RNenk3eXQ1eFpGd3c",
     "roblox:https://news.google.com/rss/search?q=Roblox%20codes&hl=pt-BR&gl=BR&ceid=BR%3Apt-419:CBMieEFVX3lxTE9KNjZFUndYNzZmcGNwTUdBMlVsVzVqRGNSeGZWVUZUQzlqVExqYy1XUVNUSzlEMGJBX2VYNmN6QnRlakdJbF9HWVV1czlUR1JuR0JtUHBFWlpYSDJWbERXT0Zic1lZMDM3dHkwbzJPYnJXbmpYa0RHeA",
     "fisch:https://news.google.com/rss/search?q=Fisch%20codes&hl=pt-BR&gl=BR&ceid=BR%3Apt-419:CBMibkFVX3lxTE9rV0NuOFNRazNNeHZQVloyWU9idy1VSmtrQklMWFhXQ1VZOUdESVM4SUZQQkNXZ0JZVlppZGlwNGxtbDJVVHFWOVNmc3VwdUEwb0lodnFCVnpvREpJVjlfZ3dWSDROVEs5bkVkRHFn",
-    "honkai-impact-3rd:https://honkaiimpact3.fandom.com/wiki/Exchange_Rewards:https://honkaiimpact3.fandom.com/wiki/Exchange_Rewards#83d8fd91c9ba"
+    "honkai-impact-3rd:https://honkaiimpact3.fandom.com/wiki/Exchange_Rewards:https://honkaiimpact3.fandom.com/wiki/Exchange_Rewards#83d8fd91c9ba",
+    "genshin-impact:https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=2&page_size=15&type=3:47950053",
+    "honkai-star-rail:https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=6&page_size=15&type=3:47950055",
+    "zenless-zone-zero:https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=8&page_size=15&type=3:47950272",
+    "zenless-zone-zero:https://bbs-api-os.hoyolab.com/community/post/wapi/getNewsList?gids=8&page_size=15&type=3:47950054",
+    "zenless-zone-zero:https://news.google.com/rss/search?q=Zenless%20Zone%20Zero%20codes&hl=pt-BR&gl=BR&ceid=BR%3Apt-419:CBMilAFBVV95cUxPM2NCbFE1THJMb0Y3UFVLTXJ5aTVCUEppTDdhUElzV1JNRUZTdzVXWV9oRTNHSDR6bTAyRG5hcC1SQVNXRWRkOEJ3djM1bWVjelNmdm5SRFB5Vk4zLVlJQ3pYNE1icUFfQ1NlbDRfdVVuWnhZWjVZWTBXQlNNak1NZVJYUWJ6UDQwdzl4NDEzTFNTeU1n",
+    "shindo-life:https://news.google.com/rss/search?q=Shindo%20Life%20codes&hl=pt-BR&gl=BR&ceid=BR%3Apt-419:CBMiXkFVX3lxTE55QkpsSlo3QlFxU3dENEZFY0hGUnY1eUlLSUk1SzV5d1NxVjFBR2dWMkFXbWVHYTkyc00tX0U2cnJaNDBZTmZhYXNkcVEwUGRhTV80RWNaMVh4TDRpS1E",
+    "blue-lock-rivals:https://news.google.com/rss/search?q=Blue%20Lock:%20Rivals%20codes&hl=pt-BR&gl=BR&ceid=BR%3Apt-419:CBMi9wFBVV95cUxQOVJ1Q1NtOV9KWFFVVFQwRHp2ZG8tMmo0ZTVsQm9xcXI2czZxUGJXUk9ZT3VsaXRTejhIQXFSM3ZOZ2ZtWXVCT1NsUWlrcHR0Ym9Qc2FQcTdUd2NRWmZlWTRKU3F1T2hELXNMM0YxSmY4bkk5YUtVdkJPVm1HODFUUnUyNi1vZ3l1SG5QNmVua1BUQUI5Q1N4QnVPNWdoZzRuOTAwWUthVlctWkdaNVVOR0JCQjdEUHVYZ3JlR2dXTWJBUE41M2xscl9QbWxzYWpsaTBqeHBMb3J3VFdRSEUwbUMyRDNYdTE2Rk5LNm9LbDdXOFN3UGhB",
+    "mobile-legends-bang-bang:https://news.google.com/rss/search?q=Mobile%20Legends:%20Bang%20Bang%20codes&hl=pt-BR&gl=BR&ceid=BR%3Apt-419:CBMitwFBVV95cUxOVmFPVmlZSDRBY3pfN3gwb0Q1ckJFSFBxbWJiRVlEeGZzLVI0Y0VaRU54bzF6LW1hZWx4TnVka0wtVkhQc19YYm5PNTU4ODBaZGF2UWM0T2RRbmRrOWkwZjNJQmJsRVM5RjU4TFZDZFJVUm1xd1RVU1RSWjFIdUttSHFWS3NYN2R3LTI1S3VNVjlReGxzRHVvOTdVVWtueF9fUTdBRTIyZmdTaUVWQnRZWDJ1TTR3Ykk",
+    "tower-of-fantasy:https://news.google.com/rss/search?q=Tower%20of%20Fantasy%20codes&hl=pt-BR&gl=BR&ceid=BR%3Apt-419:CBMiaEFVX3lxTE5pY3pJNU5oajY1NFZPUUMwVEcyQnVjMjhFcFVhVmVxZExJNlhYWWx6bFI5b2pwRUV1TXhobU15SnVHdmZRaC1ITDBTcXZhUEtrOWt4SFIweC1sUzVUWWR2UEtMSGhZb0xI"
   ],
   "candidatos": [
     {
